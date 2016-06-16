@@ -1,3 +1,10 @@
+To do : 
+
+Data : add column for competition (friendly, wolrd cup ...)
+Control the home/ext (add a column bool)
+
+
+
 To do the cities listing for stadiums
 
 https://www.maxmind.com/fr/free-world-cities-database
