@@ -1,3 +1,5 @@
+https://fr.wikipedia.org/wiki/Pr%C3%A9diction_statistique_des_r%C3%A9sultats_de_football
+
 To do : 
 
 Data : add column for competition (friendly, wolrd cup ...)
