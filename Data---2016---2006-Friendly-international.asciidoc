@@ -28,7 +28,7 @@ Albania,Ukraine,1,3,03.06.2016
 UnitedArabEmirates,Jordan,1,3,03.06.2016
 China,Trinidad&Tobago,4,2,03.06.2016
 Kosovo,FaroeIslands,2,0,03.06.2016
-Bosnia&Herzegovina,Denmark,2,2(4,03.06.2016
+Bosnia&Herzegovina,Denmark,2,2,03.06.2016
 Japan,Bulgaria,7,2,03.06.2016
 Macedonia,Iran,1,3,02.06.2016
 England,Portugal,1,0,02.06.2016
@@ -226,7 +226,7 @@ Jordan,Malta,2,0,11.11.2015
 Vanuatu,Fiji,2,1,10.11.2015
 Angola,DRCongo,1,0,07.11.2015
 HongKong,Myanmar,5,0,07.11.2015
-Namibia,Zambia,0,0(4,07.11.2015
+Namibia,Zambia,0,0,07.11.2015
 Vanuatu,Fiji,1,1,07.11.2015
 Angola,Namibia,1,0,06.11.2015
 Zambia,DRCongo,0,3,06.11.2015
@@ -490,7 +490,7 @@ Bangladesh,SriLanka,1,0,02.02.2015
 Barbados,Guyana,2,2,01.02.2015
 Bonaire,Cura�ao,1,4,01.02.2015
 Suriname,Aruba,1,0,01.02.2015
-Aruba,Cura�ao,0,0(5,30.01.2015
+Aruba,Cura�ao,0,0,30.01.2015
 Suriname,Bonaire,3,0,30.01.2015
 Chile,USA,3,2,29.01.2015
 Finland,Yemen,0,0,22.01.2015
@@ -663,8 +663,8 @@ Kosovo,Oman,1,0,07.09.2014
 Serbia,France,1,1,07.09.2014
 Morocco,Libya,3,0,07.09.2014
 Vietnam,HongKong,3,1,06.09.2014
-Philippines,Myanmar,2,3AET,06.09.2014
-Palestine,Taiwan,7,3AET,06.09.2014
+Philippines,Myanmar,2,3,06.09.2014
+Palestine,Taiwan,7,3,06.09.2014
 Bolivia,Ecuador,0,4,06.09.2014
 Chile,Mexico,0,0,06.09.2014
 Singapore,PapuaNewGuinea,2,1,06.09.2014
@@ -1271,7 +1271,7 @@ NorthKorea,Thailand,2,2,26.01.2013
 Canada,Denmark,0,4,26.01.2013
 Sweden,Finland,3,0,26.01.2013
 Thailand,Finland,1,3,23.01.2013
-Sweden,NorthKorea,1,1(4,23.01.2013
+Sweden,NorthKorea,1,1,23.01.2013
 Niger,Gambia,1,3,20.01.2013
 Chile,Haiti,3,0,20.01.2013
 Swaziland,BurkinaFaso,0,3,17.01.2013
@@ -1744,8 +1744,8 @@ Poland,Bosnia&Herzegovina,1,0,16.12.2011
 Cuba,CostaRica,1,1,11.12.2011
 Bahrain,Palestine,0,1,06.12.2011
 Suriname,Cura�ao,2,0,04.12.2011
-Aruba,Bonaire,2,2(3,04.12.2011
-Suriname,Aruba,0,0(4,02.12.2011
+Aruba,Bonaire,2,2,04.12.2011
+Suriname,Aruba,0,0,02.12.2011
 Cura�ao,Bonaire,1,3,02.12.2011
 India,Zambia,0,5,29.11.2011
 Somalia,Burundi,1,4,25.11.2011
@@ -1773,8 +1773,8 @@ Denmark,Finland,2,1,15.11.2011
 Honduras,Serbia,2,0,14.11.2011
 Brazil,Egypt,2,0,14.11.2011
 India,Malaysia,1,1,13.11.2011
-Sudan,Uganda,0,0(3,13.11.2011
-Morocco,Cameroon,1,1(2,13.11.2011
+Sudan,Uganda,0,0,13.11.2011
+Morocco,Cameroon,1,1,13.11.2011
 England,Spain,1,0,12.11.2011
 SouthAfrica,IvoryCoast,1,1,12.11.2011
 Nigeria,Botswana,0,0,12.11.2011
@@ -1940,13 +1940,13 @@ Qatar,India,1,2,17.07.2011
 Iran,Madagascar,1,0,17.07.2011
 UnitedArabEmirates,Lebanon,6,2,17.07.2011
 Kuwait,SaudiArabia,1,0,16.07.2011
-Jordan,Iraq,1,1(5,16.07.2011
+Jordan,Iraq,1,1,16.07.2011
 Oman,Syria,1,1,15.07.2011
 Thailand,Myanmar,1,1,15.07.2011
 Fiji,Vanuatu,1,2,15.07.2011
 Thailand,Myanmar,1,0,14.07.2011
 Fiji,Vanuatu,2,0,13.07.2011
-Jordan,SaudiArabia,1,1(3,13.07.2011
+Jordan,SaudiArabia,1,1,13.07.2011
 Iraq,Kuwait,0,2,13.07.2011
 Maldives,India,1,1,10.07.2011
 SolomonIslands,Vanuatu,0,0,09.07.2011
@@ -2099,9 +2099,9 @@ BurkinaFaso,CapeVerde,0,1,09.02.2011
 France,Brazil,1,0,09.02.2011
 Poland,Norway,1,0,09.02.2011
 Turkey,SouthKorea,0,0,09.02.2011
-Cyprus,Romania,1,1(4,09.02.2011
+Cyprus,Romania,1,1,09.02.2011
 Portugal,Argentina,1,2,09.02.2011
-Honduras,Ecuador,1,1(4,09.02.2011
+Honduras,Ecuador,1,1,09.02.2011
 SanMarino,Liechtenstein,0,1,09.02.2011
 Hungary,Azerbaijan,2,0,09.02.2011
 Spain,Colombia,1,0,09.02.2011
@@ -2118,7 +2118,7 @@ Swaziland,Zambia,0,4,09.02.2011
 Senegal,Guinea,3,0,09.02.2011
 ElSalvador,Haiti,1,0,09.02.2011
 Croatia,CzechRepublic,4,2,09.02.2011
-Sweden,Ukraine,1,1(4,09.02.2011
+Sweden,Ukraine,1,1,09.02.2011
 Namibia,Malawi,1,2,09.02.2011
 Venezuela,CostaRica,2,2,09.02.2011
 Latvia,Bolivia,2,1,09.02.2011
@@ -2127,7 +2127,7 @@ EquatorialGuinea,Chad,2,0,08.02.2011
 IvoryCoast,Mali,1,0,08.02.2011
 Ghana,Togo,4,1,08.02.2011
 Peru,Panama,1,0,08.02.2011
-Romania,Ukraine,2,2(2,08.02.2011
+Romania,Ukraine,2,2,08.02.2011
 Ireland,Wales,3,0,08.02.2011
 Cyprus,Sweden,0,2,08.02.2011
 Poland,Moldova,1,0,06.02.2011
@@ -2235,7 +2235,7 @@ Yemen,Uganda,2,2,07.11.2010
 Vietnam,NorthKorea,0,2,06.11.2010
 Vietnam,Singapore,1,1,04.11.2010
 Singapore,NorthKorea,1,2,02.11.2010
-NetherlandsAntilles,Suriname,2,2(6,31.10.2010
+NetherlandsAntilles,Suriname,2,2,31.10.2010
 NetherlandsAntilles,Aruba,3,0,29.10.2010
 Botswana,Swaziland,2,0,27.10.2010
 Panama,Cuba,0,3,26.10.2010
@@ -2720,7 +2720,7 @@ Namibia,Swaziland,1,1,05.09.2009
 Angola,Senegal,1,1,05.09.2009
 England,Slovenia,2,1,05.09.2009
 Malta,CapeVerde,0,2,04.09.2009
-India,Syria,1,1(5,31.08.2009
+India,Syria,1,1,31.08.2009
 Bahrain,Iran,4,2,31.08.2009
 SaudiArabia,Malaysia,2,1,30.08.2009
 India,Syria,0,1,29.08.2009
@@ -3481,7 +3481,7 @@ Ghana,Morocco,2,0,08.09.2007
 Peru,Colombia,2,2,08.09.2007
 Venezuela,Paraguay,3,2,08.09.2007
 Bahrain,Jordan,1,3,07.09.2007
-Austria,Japan,0,0(4,07.09.2007
+Austria,Japan,0,0,07.09.2007
 Switzerland,Chile,2,1,07.09.2007
 Tanzania,Uganda,1,0,01.09.2007
 India,Syria,1,0,29.08.2007
@@ -3870,7 +3870,7 @@ Italy,Ukraine,0,0,02.06.2006
 Sweden,Chile,1,1,02.06.2006
 Turkey,Angola,3,2,02.06.2006
 Libya,Belarus,1,1,02.06.2006
-Tunisia,Uruguay,0,0(1,02.06.2006
+Tunisia,Uruguay,0,0,02.06.2006
 Netherlands,Mexico,2,1,01.06.2006
 Norway,SouthKorea,0,0,01.06.2006
 Estonia,NewZealand,1,1,31.05.2006
@@ -3963,7 +3963,7 @@ Mexico,Ghana,1,0,01.03.2006
 Spain,IvoryCoast,3,2,01.03.2006
 Venezuela,Colombia,1,1,01.03.2006
 Turkey,CzechRepublic,2,2,01.03.2006
-Finland,Belarus,2,2(5,01.03.2006
+Finland,Belarus,2,2,01.03.2006
 Tunisia,Serbia&Montenegro,0,1,01.03.2006
 Macedonia,Bulgaria,0,1,01.03.2006
 Israel,Denmark,0,2,01.03.2006
@@ -3978,7 +3978,7 @@ Greece,Belarus,1,0,28.02.2006
 Romania,Armenia,2,0,28.02.2006
 Algeria,BurkinaFaso,0,0,28.02.2006
 Japan,Bosnia&Herzegovina,2,2,28.02.2006
-Finland,Kazakhstan,0,0(1,28.02.2006
+Finland,Kazakhstan,0,0,28.02.2006
 Cyprus,Slovenia,0,1,28.02.2006
 Azerbaijan,Ukraine,0,0,28.02.2006
 Trinidad&Tobago,Iceland,2,0,28.02.2006
