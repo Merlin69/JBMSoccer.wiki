@@ -1,3 +1,7 @@
+http://www.lfp.fr/joueur/pele-yohann -> tou sles resultats de la ligue 1
+
+http://www.transfermarkt.fr/statistik/transfertage -> tous les transferts
+
 http://www.stat-athens.aueb.gr/~jbn/papers/files/20_Karlis_Ntzoufras_2009_IMA_presentation_handouts_v01.pdf
 
 https://fr.wikipedia.org/wiki/Pr%C3%A9diction_statistique_des_r%C3%A9sultats_de_football
