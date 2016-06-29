@@ -1,4 +1,4 @@
-rsssf.com/histdom.html -> All results from all leagues, to parse
+http://www.rsssf.com/histdom.html -> All results from all leagues, to parse
 
 http://www.lfp.fr/joueur/pele-yohann -> tou sles resultats de la ligue 1
 
@@ -18,4 +18,3 @@ Control the home/ext (add a column bool)
 To do the cities listing for stadiums
 
 https://www.maxmind.com/fr/free-world-cities-database
-
