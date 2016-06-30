@@ -8,13 +8,3 @@ http://www.stat-athens.aueb.gr/~jbn/papers/files/20_Karlis_Ntzoufras_2009_IMA_pr
 
 https://fr.wikipedia.org/wiki/Pr%C3%A9diction_statistique_des_r%C3%A9sultats_de_football
 
-To do : 
-
-Data : add column for competition (friendly, wolrd cup ...)
-Control the home/ext (add a column bool)
-
-
-
-To do the cities listing for stadiums
-
-https://www.maxmind.com/fr/free-world-cities-database
