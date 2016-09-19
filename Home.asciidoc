@@ -3,7 +3,7 @@
 Comparer log loss /
 Algo gen pour meta param /
 Donnees des equipes par joueurs /
-Donnees du timing des buts (m)/
+Donnees du timing des buts (m) /
 Configs dans les datas (m)
 
 Merlin (m) - JB 
