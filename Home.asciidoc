@@ -1,3 +1,16 @@
+###### TO DO ######
+
+Comparer log loss 
+Algo gen pour meta param
+Donnees des equipes par joueurs
+Donnees du timing des buts
+Configs dans les datas
+
+Merlin - 
+JB - 
+
+###### END TO DO ######
+
 http://www.rsssf.com/histdom.html -> All results from all leagues, to parse
 
 http://www.lfp.fr/joueur/pele-yohann -> tou sles resultats de la ligue 1
