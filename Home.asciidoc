@@ -1,9 +1,9 @@
 ###### TO DO ######
 
-Comparer log loss 
-Algo gen pour meta param
-Donnees des equipes par joueurs
-Donnees du timing des buts
+Comparer log loss /
+Algo gen pour meta param /
+Donnees des equipes par joueurs /
+Donnees du timing des buts /
 Configs dans les datas
 
 Merlin - 
