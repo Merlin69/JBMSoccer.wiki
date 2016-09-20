@@ -4,7 +4,8 @@ Comparer log loss /
 Algo gen pour meta param /
 Donnees des equipes par joueurs /
 Donnees du timing des buts (m) /
-Configs dans les datas (m)
+Configs dans les datas (m) /
+optimiser les meta param par fenetre glissante (genre par 5 ans) et voir si evolution (ou random), et par an sur les dernieres années pour voir si prédictible
 
 Merlin (m) - JB 
 
