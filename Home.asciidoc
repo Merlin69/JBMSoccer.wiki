@@ -1,5 +1,11 @@
 ###### TO DO ######
 
+26 09 2016 Merlin - Virer les noms des pays, mettre les cotes min et cotes moyenne (en harmonique), pouvoir foutre toutesles cotes si voulu, check de tous les macths les as ton bien ?, check sur les scores, attendance (toutes les infos globalement on les met)
+
+Data des buts
+
+###### TO DO ######
+
 Comparer log loss /
 Algo gen pour meta param /
 Donnees des equipes par joueurs /
